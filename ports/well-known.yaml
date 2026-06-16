@@ -1,10 +1,14 @@
-gateway: 3002
+# Well-known ports — cofiswarm-common (Sprint 34: :3002 gateway deprecated).
+# Edge: UI nginx ui:3000 → dispatch and satellite services on host.
+
 ui: 3000
 dispatch: 8010
 config: 8011
 agent_registry: 8012
 slot_manager: 8013
 kvpool: 8014
+configure: 8017
+observer: 8016
 orchestrate: 3003
 rag: 8001
 mode_flat: 8021
@@ -14,3 +18,4 @@ mode_router: 8024
 zmq_control: 5555
 zmq_pub: 5556
 infer_internal: 8080
+gateway_legacy_proxy: 3002  # archived — use ui:3000 + dispatch:8010
