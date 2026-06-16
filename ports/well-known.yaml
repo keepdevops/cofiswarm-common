@@ -1,0 +1,16 @@
+gateway: 3002
+ui: 3000
+dispatch: 8010
+config: 8011
+agent_registry: 8012
+slot_manager: 8013
+kvpool: 8014
+orchestrate: 3003
+rag: 8001
+mode_flat: 8021
+mode_pipeline: 8022
+mode_cascade: 8023
+mode_router: 8024
+zmq_control: 5555
+zmq_pub: 5556
+infer_internal: 8080
