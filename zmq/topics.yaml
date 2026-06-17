@@ -8,3 +8,16 @@ topics:
   - swarm.infer.llama.metrics
   - swarm.infer.mlx.metrics
   - swarm.adapter.opencode.step
+
+  # observer control plane — event-driven presence, alerts, and streaming
+  # (carried by the bus; presence/dispatch logic lives in agent-registry/observer).
+  - swarm.observer.announce      # component -> bus: join / re-announce
+  - swarm.observer.goodbye       # component -> bus: graceful leave
+  - swarm.observer.presence      # bus -> observers: online/offline updates
+  - swarm.observer.alert         # bus -> observers: needed-component-down / timeout
+  - swarm.observer.request       # observer -> middle man: inference request
+  - swarm.observer.roster        # observer -> middle man: roster snapshot (late joiners)
+  - swarm.observer.cancel        # observer -> models: cancel an in-flight request
+  - swarm.observer.hello         # middle man -> components: re-announce on restart
+  - swarm.observer.model.*       # middle man -> model: per-model dispatch (req/reply)
+  - swarm.observer.tokens.*      # model -> observers: streamed tokens + final usage
