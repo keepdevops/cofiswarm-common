@@ -11,6 +11,8 @@ configure: 8017
 observer: 8016
 orchestrate: 3003
 rag: 8001
+convert: 8015
+rag_worker: 8018
 mode_flat: 8021
 mode_pipeline: 8022
 mode_cascade: 8023
