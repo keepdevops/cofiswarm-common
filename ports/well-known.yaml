@@ -9,8 +9,8 @@ slot_manager: 8013
 kvpool: 8014
 configure: 8017
 observer: 8016
-orchestrate: 3003
-rag: 8001
+orchestrate: 8025
+rag: 8019
 convert: 8015
 rag_worker: 8018
 mode_flat: 8021
